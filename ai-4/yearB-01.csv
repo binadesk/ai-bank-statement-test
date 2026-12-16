@@ -1,0 +1,281 @@
+month,flow,category,recognized_transaction_count,amount_usd,notes
+2025-01,credit,Customer receipts - payment processors,5,47234.94,OCR categorized; review against statement
+2025-01,credit,Internal transfers in,1,6161.22,OCR categorized; review against statement
+2025-01,credit,Other deposits / incoming wires,7,15233.71,OCR categorized; review against statement
+2025-01,credit,Tax refunds and credits,1,7191.79,OCR categorized; review against statement
+2025-01,credit,Vendor refunds,1,111.98,OCR categorized; review against statement
+2025-01,credit,Reconciliation difference / OCR uncertainty,,25886.48,Statement total less extracted category amounts; may be positive or negative
+2025-01,credit,STATEMENT TOTAL,,101820.12,Authoritative monthly summary
+2025-01,debit,Bank and processing fees,6,341.22,OCR categorized; review against statement
+2025-01,debit,Cash withdrawals - review,2,600.00,OCR categorized; review against statement
+2025-01,debit,Credit card payments - not expense classified,2,5048.45,OCR categorized; review against statement
+2025-01,debit,Fuel,3,345.04,OCR categorized; review against statement
+2025-01,debit,Loan payments,1,731.00,OCR categorized; review against statement
+2025-01,debit,"Materials, supplies and retail",11,9345.18,OCR categorized; review against statement
+2025-01,debit,Meals,2,27.63,OCR categorized; review against statement
+2025-01,debit,Other debits - review,1,400.97,OCR categorized; review against statement
+2025-01,debit,Outgoing wires - review,1,4000.00,OCR categorized; review against statement
+2025-01,debit,Owner transfers / compensation - review,2,7000.00,OCR categorized; review against statement
+2025-01,debit,Parking,8,80.00,OCR categorized; review against statement
+2025-01,debit,Payments to individuals - review,5,9133.32,OCR categorized; review against statement
+2025-01,debit,Payroll,2,17454.90,OCR categorized; review against statement
+2025-01,debit,Payroll taxes,7,15506.85,OCR categorized; review against statement
+2025-01,debit,Phone and internet,4,1070.13,OCR categorized; review against statement
+2025-01,debit,Rent,1,3957.67,OCR categorized; review against statement
+2025-01,debit,Returned deposits - reversal,1,2412.86,OCR categorized; review against statement
+2025-01,debit,Software subscriptions,1,30.70,OCR categorized; review against statement
+2025-01,debit,Transfers - review,3,3500.00,OCR categorized; review against statement
+2025-01,debit,Unclassified debits - review,8,10178.41,OCR categorized; review against statement
+2025-01,debit,Utilities,2,2337.71,OCR categorized; review against statement
+2025-01,debit,Reconciliation difference / OCR uncertainty,,51708.48,Statement total less extracted category amounts; may be positive or negative
+2025-01,debit,STATEMENT TOTAL,,145210.52,Authoritative monthly summary
+2025-02,credit,Customer receipts - payment processors,12,87666.43,OCR categorized; review against statement
+2025-02,credit,Internal transfers in,1,3850.60,OCR categorized; review against statement
+2025-02,credit,Other deposits / incoming wires,8,24968.34,OCR categorized; review against statement
+2025-02,credit,Reconciliation difference / OCR uncertainty,,6098.26,Statement total less extracted category amounts; may be positive or negative
+2025-02,credit,STATEMENT TOTAL,,122583.63,Authoritative monthly summary
+2025-02,debit,Bank and processing fees,1,15.00,OCR categorized; review against statement
+2025-02,debit,Cash withdrawals - review,5,1780.00,OCR categorized; review against statement
+2025-02,debit,Credit card payments - not expense classified,6,16602.18,OCR categorized; review against statement
+2025-02,debit,Fuel,6,380.98,OCR categorized; review against statement
+2025-02,debit,Loan payments,7,4417.00,OCR categorized; review against statement
+2025-02,debit,"Materials, supplies and retail",7,2060.46,OCR categorized; review against statement
+2025-02,debit,Meals,3,78.97,OCR categorized; review against statement
+2025-02,debit,Other debits - review,2,2671.97,OCR categorized; review against statement
+2025-02,debit,Owner transfers / compensation - review,2,7000.00,OCR categorized; review against statement
+2025-02,debit,Parking,7,70.00,OCR categorized; review against statement
+2025-02,debit,Payments to individuals - review,5,28637.21,OCR categorized; review against statement
+2025-02,debit,Payroll,5,24294.51,OCR categorized; review against statement
+2025-02,debit,Payroll taxes,3,8001.65,OCR categorized; review against statement
+2025-02,debit,Phone and internet,5,1460.47,OCR categorized; review against statement
+2025-02,debit,Returned deposits - reversal,1,1334.97,OCR categorized; review against statement
+2025-02,debit,Software subscriptions,3,205.05,OCR categorized; review against statement
+2025-02,debit,Unclassified debits - review,11,11139.43,OCR categorized; review against statement
+2025-02,debit,Utilities,2,1267.44,OCR categorized; review against statement
+2025-02,debit,Reconciliation difference / OCR uncertainty,,23337.10,Statement total less extracted category amounts; may be positive or negative
+2025-02,debit,STATEMENT TOTAL,,134754.39,Authoritative monthly summary
+2025-03,credit,Customer receipts - payment processors,8,83553.88,OCR categorized; review against statement
+2025-03,credit,Other deposits / incoming wires,3,14046.00,OCR categorized; review against statement
+2025-03,credit,Vendor refunds,1,23.43,OCR categorized; review against statement
+2025-03,credit,Reconciliation difference / OCR uncertainty,,76691.70,Statement total less extracted category amounts; may be positive or negative
+2025-03,credit,STATEMENT TOTAL,,174315.01,Authoritative monthly summary
+2025-03,debit,Bank and processing fees,2,50.00,OCR categorized; review against statement
+2025-03,debit,Cash withdrawals - review,3,1500.00,OCR categorized; review against statement
+2025-03,debit,Credit card payments - not expense classified,1,4276.07,OCR categorized; review against statement
+2025-03,debit,Fuel,3,234.84,OCR categorized; review against statement
+2025-03,debit,"Materials, supplies and retail",6,2769.67,OCR categorized; review against statement
+2025-03,debit,Other debits - review,5,7776.32,OCR categorized; review against statement
+2025-03,debit,Owner transfers / compensation - review,1,2500.00,OCR categorized; review against statement
+2025-03,debit,Parking,4,40.00,OCR categorized; review against statement
+2025-03,debit,Payments to individuals - review,1,2325.00,OCR categorized; review against statement
+2025-03,debit,Payroll,4,33586.34,OCR categorized; review against statement
+2025-03,debit,Payroll taxes,1,3785.39,OCR categorized; review against statement
+2025-03,debit,Phone and internet,2,554.80,OCR categorized; review against statement
+2025-03,debit,Rent,1,1880.00,OCR categorized; review against statement
+2025-03,debit,Software subscriptions,1,48.34,OCR categorized; review against statement
+2025-03,debit,Transfers - review,2,5800.00,OCR categorized; review against statement
+2025-03,debit,Unclassified debits - review,8,8290.32,OCR categorized; review against statement
+2025-03,debit,Reconciliation difference / OCR uncertainty,,64589.79,Statement total less extracted category amounts; may be positive or negative
+2025-03,debit,STATEMENT TOTAL,,140006.88,Authoritative monthly summary
+2025-04,credit,Customer receipts - payment processors,1,1804.25,OCR categorized; review against statement
+2025-04,credit,Reconciliation difference / OCR uncertainty,,102980.07,Statement total less extracted category amounts; may be positive or negative
+2025-04,credit,STATEMENT TOTAL,,104784.32,Authoritative monthly summary
+2025-04,debit,Bank and processing fees,1,35.00,OCR categorized; review against statement
+2025-04,debit,Loan payments,1,731.00,OCR categorized; review against statement
+2025-04,debit,"Materials, supplies and retail",3,1004.69,OCR categorized; review against statement
+2025-04,debit,Meals,1,30.49,OCR categorized; review against statement
+2025-04,debit,Other debits - review,1,55.10,OCR categorized; review against statement
+2025-04,debit,Payments to individuals - review,2,3000.00,OCR categorized; review against statement
+2025-04,debit,Software subscriptions,2,186.14,OCR categorized; review against statement
+2025-04,debit,Reconciliation difference / OCR uncertainty,,125606.28,Statement total less extracted category amounts; may be positive or negative
+2025-04,debit,STATEMENT TOTAL,,130648.70,Authoritative monthly summary
+2025-05,credit,Internal transfers in,1,6200.00,OCR categorized; review against statement
+2025-05,credit,Other deposits / incoming wires,2,6093.08,OCR categorized; review against statement
+2025-05,credit,Reconciliation difference / OCR uncertainty,,86632.03,Statement total less extracted category amounts; may be positive or negative
+2025-05,credit,STATEMENT TOTAL,,98925.11,Authoritative monthly summary
+2025-05,debit,Bank and processing fees,4,2230.97,OCR categorized; review against statement
+2025-05,debit,Cash withdrawals - review,3,2060.00,OCR categorized; review against statement
+2025-05,debit,Credit card payments - not expense classified,5,8771.02,OCR categorized; review against statement
+2025-05,debit,Fuel,2,149.58,OCR categorized; review against statement
+2025-05,debit,Insurance,1,1348.64,OCR categorized; review against statement
+2025-05,debit,Loan payments,1,731.00,OCR categorized; review against statement
+2025-05,debit,"Materials, supplies and retail",6,1582.56,OCR categorized; review against statement
+2025-05,debit,Meals,2,65.21,OCR categorized; review against statement
+2025-05,debit,Other debits - review,1,123.21,OCR categorized; review against statement
+2025-05,debit,Outgoing wires - review,2,7175.50,OCR categorized; review against statement
+2025-05,debit,Parking,6,60.00,OCR categorized; review against statement
+2025-05,debit,Payments to individuals - review,3,3950.00,OCR categorized; review against statement
+2025-05,debit,Rent,1,4123.53,OCR categorized; review against statement
+2025-05,debit,Returned deposits - reversal,1,3732.01,OCR categorized; review against statement
+2025-05,debit,Transfers - review,1,2200.00,OCR categorized; review against statement
+2025-05,debit,Unclassified debits - review,5,10862.57,OCR categorized; review against statement
+2025-05,debit,Utilities,2,2344.24,OCR categorized; review against statement
+2025-05,debit,Reconciliation difference / OCR uncertainty,,68468.67,Statement total less extracted category amounts; may be positive or negative
+2025-05,debit,STATEMENT TOTAL,,119978.71,Authoritative monthly summary
+2025-06,credit,Customer receipts - payment processors,7,63749.62,OCR categorized; review against statement
+2025-06,credit,Internal transfers in,2,1341.77,OCR categorized; review against statement
+2025-06,credit,Other deposits / incoming wires,7,69439.84,OCR categorized; review against statement
+2025-06,credit,Tax refunds and credits,1,5701.90,OCR categorized; review against statement
+2025-06,credit,Vendor refunds,3,182.97,OCR categorized; review against statement
+2025-06,credit,Reconciliation difference / OCR uncertainty,,8876.95,Statement total less extracted category amounts; may be positive or negative
+2025-06,credit,STATEMENT TOTAL,,149293.05,Authoritative monthly summary
+2025-06,debit,Bank and processing fees,2,7134.06,OCR categorized; review against statement
+2025-06,debit,Cash withdrawals - review,4,1500.00,OCR categorized; review against statement
+2025-06,debit,Credit card payments - not expense classified,6,16254.54,OCR categorized; review against statement
+2025-06,debit,Fuel,3,271.88,OCR categorized; review against statement
+2025-06,debit,Insurance,2,1570.49,OCR categorized; review against statement
+2025-06,debit,"Materials, supplies and retail",12,4253.06,OCR categorized; review against statement
+2025-06,debit,Meals,6,188.51,OCR categorized; review against statement
+2025-06,debit,Other debits - review,5,2470.30,OCR categorized; review against statement
+2025-06,debit,Outgoing wires - review,1,12000.00,OCR categorized; review against statement
+2025-06,debit,Owner transfers / compensation - review,1,3000.00,OCR categorized; review against statement
+2025-06,debit,Parking,11,110.00,OCR categorized; review against statement
+2025-06,debit,Payments to individuals - review,4,7450.00,OCR categorized; review against statement
+2025-06,debit,Payroll,3,27364.67,OCR categorized; review against statement
+2025-06,debit,Payroll taxes,4,6670.98,OCR categorized; review against statement
+2025-06,debit,Phone and internet,5,1406.46,OCR categorized; review against statement
+2025-06,debit,Rent,2,10065.04,OCR categorized; review against statement
+2025-06,debit,Software subscriptions,1,202.58,OCR categorized; review against statement
+2025-06,debit,Unclassified debits - review,13,11176.22,OCR categorized; review against statement
+2025-06,debit,Utilities,4,3934.21,OCR categorized; review against statement
+2025-06,debit,Reconciliation difference / OCR uncertainty,,21443.97,Statement total less extracted category amounts; may be positive or negative
+2025-06,debit,STATEMENT TOTAL,,138466.97,Authoritative monthly summary
+2025-07,credit,Customer receipts - payment processors,8,85625.26,OCR categorized; review against statement
+2025-07,credit,Internal transfers in,2,8982.23,OCR categorized; review against statement
+2025-07,credit,Other deposits / incoming wires,7,20418.34,OCR categorized; review against statement
+2025-07,credit,Reconciliation difference / OCR uncertainty,,15614.14,Statement total less extracted category amounts; may be positive or negative
+2025-07,credit,STATEMENT TOTAL,,130639.97,Authoritative monthly summary
+2025-07,debit,Bank and processing fees,3,65.00,OCR categorized; review against statement
+2025-07,debit,Cash withdrawals - review,1,140.00,OCR categorized; review against statement
+2025-07,debit,Credit card payments - not expense classified,5,18335.60,OCR categorized; review against statement
+2025-07,debit,Fuel,6,644.91,OCR categorized; review against statement
+2025-07,debit,Insurance,2,3530.91,OCR categorized; review against statement
+2025-07,debit,Loan payments,3,2193.00,OCR categorized; review against statement
+2025-07,debit,"Materials, supplies and retail",8,2221.01,OCR categorized; review against statement
+2025-07,debit,Meals,2,70.32,OCR categorized; review against statement
+2025-07,debit,Other debits - review,3,2144.00,OCR categorized; review against statement
+2025-07,debit,Owner transfers / compensation - review,2,9000.00,OCR categorized; review against statement
+2025-07,debit,Parking,7,70.00,OCR categorized; review against statement
+2025-07,debit,Payments to individuals - review,5,8306.77,OCR categorized; review against statement
+2025-07,debit,Payroll,3,30253.07,OCR categorized; review against statement
+2025-07,debit,Payroll taxes,1,4777.47,OCR categorized; review against statement
+2025-07,debit,Phone and internet,7,2409.61,OCR categorized; review against statement
+2025-07,debit,Rent,2,8924.25,OCR categorized; review against statement
+2025-07,debit,Returned deposits - reversal,1,3404.97,OCR categorized; review against statement
+2025-07,debit,Software subscriptions,3,310.76,OCR categorized; review against statement
+2025-07,debit,Transfers - review,3,3575.00,OCR categorized; review against statement
+2025-07,debit,Unclassified debits - review,9,7848.42,OCR categorized; review against statement
+2025-07,debit,Utilities,4,1809.50,OCR categorized; review against statement
+2025-07,debit,Reconciliation difference / OCR uncertainty,,19771.69,Statement total less extracted category amounts; may be positive or negative
+2025-07,debit,STATEMENT TOTAL,,129806.26,Authoritative monthly summary
+2025-08,credit,Customer receipts - payment processors,12,106253.82,OCR categorized; review against statement
+2025-08,credit,Internal transfers in,1,7875.71,OCR categorized; review against statement
+2025-08,credit,Other deposits / incoming wires,5,36349.79,OCR categorized; review against statement
+2025-08,credit,Reconciliation difference / OCR uncertainty,,17763.53,Statement total less extracted category amounts; may be positive or negative
+2025-08,credit,STATEMENT TOTAL,,168242.85,Authoritative monthly summary
+2025-08,debit,Bank and processing fees,3,65.00,OCR categorized; review against statement
+2025-08,debit,Cash withdrawals - review,2,1060.00,OCR categorized; review against statement
+2025-08,debit,Credit card payments - not expense classified,7,25816.54,OCR categorized; review against statement
+2025-08,debit,Insurance,3,3383.12,OCR categorized; review against statement
+2025-08,debit,Loan payments,2,1462.00,OCR categorized; review against statement
+2025-08,debit,"Materials, supplies and retail",14,3342.22,OCR categorized; review against statement
+2025-08,debit,Meals,4,122.63,OCR categorized; review against statement
+2025-08,debit,Other debits - review,2,6848.81,OCR categorized; review against statement
+2025-08,debit,Outgoing wires - review,1,8500.00,OCR categorized; review against statement
+2025-08,debit,Owner transfers / compensation - review,2,3500.00,OCR categorized; review against statement
+2025-08,debit,Parking,9,186.00,OCR categorized; review against statement
+2025-08,debit,Payments to individuals - review,6,9550.00,OCR categorized; review against statement
+2025-08,debit,Payroll,5,39531.53,OCR categorized; review against statement
+2025-08,debit,Payroll taxes,4,11717.79,OCR categorized; review against statement
+2025-08,debit,Phone and internet,8,3319.53,OCR categorized; review against statement
+2025-08,debit,Returned deposits - reversal,1,3120.17,OCR categorized; review against statement
+2025-08,debit,Software subscriptions,7,526.32,OCR categorized; review against statement
+2025-08,debit,Transfers - review,4,7414.00,OCR categorized; review against statement
+2025-08,debit,Unclassified debits - review,9,18139.24,OCR categorized; review against statement
+2025-08,debit,Utilities,3,1611.19,OCR categorized; review against statement
+2025-08,debit,Reconciliation difference / OCR uncertainty,,13461.28,Statement total less extracted category amounts; may be positive or negative
+2025-08,debit,STATEMENT TOTAL,,162677.37,Authoritative monthly summary
+2025-09,credit,Customer receipts - payment processors,7,39017.90,OCR categorized; review against statement
+2025-09,credit,Internal transfers in,1,1500.00,OCR categorized; review against statement
+2025-09,credit,Other deposits / incoming wires,10,57474.50,OCR categorized; review against statement
+2025-09,credit,Tax refunds and credits,2,11162.57,OCR categorized; review against statement
+2025-09,credit,Reconciliation difference / OCR uncertainty,,12309.26,Statement total less extracted category amounts; may be positive or negative
+2025-09,credit,STATEMENT TOTAL,,121464.23,Authoritative monthly summary
+2025-09,debit,Bank and processing fees,3,65.00,OCR categorized; review against statement
+2025-09,debit,Cash withdrawals - review,1,1000.00,OCR categorized; review against statement
+2025-09,debit,Credit card payments - not expense classified,2,6641.74,OCR categorized; review against statement
+2025-09,debit,Fuel,3,326.65,OCR categorized; review against statement
+2025-09,debit,Insurance,4,5399.38,OCR categorized; review against statement
+2025-09,debit,Loan payments,2,1462.00,OCR categorized; review against statement
+2025-09,debit,"Materials, supplies and retail",15,4310.19,OCR categorized; review against statement
+2025-09,debit,Meals,2,90.15,OCR categorized; review against statement
+2025-09,debit,Outgoing wires - review,1,4000.00,OCR categorized; review against statement
+2025-09,debit,Owner transfers / compensation - review,2,1581.18,OCR categorized; review against statement
+2025-09,debit,Parking,11,110.00,OCR categorized; review against statement
+2025-09,debit,Payments to individuals - review,7,10063.31,OCR categorized; review against statement
+2025-09,debit,Payroll,2,11949.79,OCR categorized; review against statement
+2025-09,debit,Payroll taxes,3,8019.96,OCR categorized; review against statement
+2025-09,debit,Phone and internet,11,9614.69,OCR categorized; review against statement
+2025-09,debit,Rent,2,9081.49,OCR categorized; review against statement
+2025-09,debit,Returned deposits - reversal,1,3508.06,OCR categorized; review against statement
+2025-09,debit,Software subscriptions,2,114.32,OCR categorized; review against statement
+2025-09,debit,Transfers - review,1,2000.00,OCR categorized; review against statement
+2025-09,debit,Unclassified debits - review,7,7521.16,OCR categorized; review against statement
+2025-09,debit,Utilities,6,2980.05,OCR categorized; review against statement
+2025-09,debit,Reconciliation difference / OCR uncertainty,,9805.39,Statement total less extracted category amounts; may be positive or negative
+2025-09,debit,STATEMENT TOTAL,,99644.51,Authoritative monthly summary
+2025-10,credit,Customer receipts - payment processors,3,8421.82,OCR categorized; review against statement
+2025-10,credit,Internal transfers in,3,15671.05,OCR categorized; review against statement
+2025-10,credit,Other deposits / incoming wires,10,29297.20,OCR categorized; review against statement
+2025-10,credit,Reconciliation difference / OCR uncertainty,,18171.69,Statement total less extracted category amounts; may be positive or negative
+2025-10,credit,STATEMENT TOTAL,,71561.76,Authoritative monthly summary
+2025-10,debit,Bank and processing fees,7,271.87,OCR categorized; review against statement
+2025-10,debit,Cash withdrawals - review,5,2260.00,OCR categorized; review against statement
+2025-10,debit,Credit card payments - not expense classified,3,7492.91,OCR categorized; review against statement
+2025-10,debit,Fuel,5,489.88,OCR categorized; review against statement
+2025-10,debit,Insurance,2,1163.24,OCR categorized; review against statement
+2025-10,debit,Loan payments,1,731.00,OCR categorized; review against statement
+2025-10,debit,"Materials, supplies and retail",11,2255.49,OCR categorized; review against statement
+2025-10,debit,Meals,2,48.23,OCR categorized; review against statement
+2025-10,debit,Other debits - review,6,3617.67,OCR categorized; review against statement
+2025-10,debit,Outgoing wires - review,1,3186.80,OCR categorized; review against statement
+2025-10,debit,Owner transfers / compensation - review,2,6500.00,OCR categorized; review against statement
+2025-10,debit,Parking,10,100.00,OCR categorized; review against statement
+2025-10,debit,Payroll,1,3186.27,OCR categorized; review against statement
+2025-10,debit,Payroll taxes,4,8536.48,OCR categorized; review against statement
+2025-10,debit,Phone and internet,5,865.27,OCR categorized; review against statement
+2025-10,debit,Returned deposits - reversal,1,3046.37,OCR categorized; review against statement
+2025-10,debit,Software subscriptions,6,417.54,OCR categorized; review against statement
+2025-10,debit,Transfers - review,4,5350.00,OCR categorized; review against statement
+2025-10,debit,Unclassified debits - review,5,5210.09,OCR categorized; review against statement
+2025-10,debit,Utilities,1,283.11,OCR categorized; review against statement
+2025-10,debit,Reconciliation difference / OCR uncertainty,,16361.63,Statement total less extracted category amounts; may be positive or negative
+2025-10,debit,STATEMENT TOTAL,,71373.85,Authoritative monthly summary
+2025-11,credit,Customer receipts - payment processors,5,9243.34,OCR categorized; review against statement
+2025-11,credit,Internal transfers in,1,4000.00,OCR categorized; review against statement
+2025-11,credit,Other deposits / incoming wires,12,68909.18,OCR categorized; review against statement
+2025-11,credit,Reconciliation difference / OCR uncertainty,,33362.37,Statement total less extracted category amounts; may be positive or negative
+2025-11,credit,STATEMENT TOTAL,,115514.89,Authoritative monthly summary
+2025-11,debit,Bank and processing fees,3,250.55,OCR categorized; review against statement
+2025-11,debit,Cash withdrawals - review,2,1500.00,OCR categorized; review against statement
+2025-11,debit,Credit card payments - not expense classified,1,3430.49,OCR categorized; review against statement
+2025-11,debit,"Materials, supplies and retail",4,2233.36,OCR categorized; review against statement
+2025-11,debit,Meals,1,43.99,OCR categorized; review against statement
+2025-11,debit,Other debits - review,2,2500.00,OCR categorized; review against statement
+2025-11,debit,Owner transfers / compensation - review,1,2000.00,OCR categorized; review against statement
+2025-11,debit,Parking,6,60.00,OCR categorized; review against statement
+2025-11,debit,Payments to individuals - review,4,3745.63,OCR categorized; review against statement
+2025-11,debit,Payroll,2,11115.26,OCR categorized; review against statement
+2025-11,debit,Payroll taxes,1,2596.29,OCR categorized; review against statement
+2025-11,debit,Phone and internet,4,1151.68,OCR categorized; review against statement
+2025-11,debit,Rent,1,3194.12,OCR categorized; review against statement
+2025-11,debit,Returned deposits - reversal,1,3015.98,OCR categorized; review against statement
+2025-11,debit,Transfers - review,2,8413.40,OCR categorized; review against statement
+2025-11,debit,Unclassified debits - review,5,5743.73,OCR categorized; review against statement
+2025-11,debit,Utilities,2,1563.60,OCR categorized; review against statement
+2025-11,debit,Reconciliation difference / OCR uncertainty,,60179.14,Statement total less extracted category amounts; may be positive or negative
+2025-11,debit,STATEMENT TOTAL,,112737.22,Authoritative monthly summary
+2025-12,credit,Reconciliation difference / OCR uncertainty,,110936.64,Statement total less extracted category amounts; may be positive or negative
+2025-12,credit,STATEMENT TOTAL,,110936.64,Authoritative monthly summary
+2025-12,debit,Reconciliation difference / OCR uncertainty,,133804.73,Statement total less extracted category amounts; may be positive or negative
+2025-12,debit,STATEMENT TOTAL,,133804.73,Authoritative monthly summary
