@@ -25,7 +25,7 @@ Mistakes in each year:
 | yearD-01 | 3,672 | 627 | 850 | 2,891 | 0 |
 | **Total** | **10,142** | **1,744** | **2,892** | **4,706** | **0** |
 
-We don't name the AI models. AI-4 read 894 of the 1,554 lines in the first year, filled each month's gap with a "reconciliation difference" line and read nothing in December, so we stopped testing it. Its answer is in `ai-4/`.
+We don't name the AI models. We tried AI-4 on 8 statement documents with about 3,600 transactions, including single months that are not part of the table above, and it left out more than 1,400 of them. On the first year of this test, for example, it read 894 of the 1,554 lines, filled each month's gap with a "reconciliation difference" line and read nothing in December, so we stopped testing it. Its answer is in `ai-4/`.
 
 ## How we counted
 
